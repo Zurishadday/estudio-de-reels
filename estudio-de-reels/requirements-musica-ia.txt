@@ -1,0 +1,4 @@
+# Opcional: la IA que "escucha" la música (oir_musica.py). transformers 5 no sirve con CLAP.
+torch
+transformers>=4.45,<5
+truststore

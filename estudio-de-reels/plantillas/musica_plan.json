@@ -1,0 +1,16 @@
+{
+ "nota": "Plan de música de un reel. Rutas relativas a la carpeta del reel. 'cancion' y 'golpe' son un pedazo único del nombre del archivo en musica/catalogo.json (el id de Pixabay basta). Ver referencias/mezcla.md.",
+ "video": "salida/final_sfx.mp4",
+ "voz": "salida/final_sfx.mp4",
+ "salida": "salida/final_musica.mp4",
+ "portada": "assets/portada_1.png",
+ "bloques": [
+  {"cancion": "ID_CANCION_EXPLICACION", "desde": 0.6, "hasta": 29.0, "db": -8},
+  {"cancion": "ID_CANCION_CIERRE", "desde": 28.4, "hasta": "fin", "db": -4, "sube_en": 40.4}
+ ],
+ "golpes": [
+  {"golpe": "ID_GOLPE_APERTURA", "en": 2.08, "vol": 0.8},
+  {"golpe": "ID_GOLPE_GIRO", "en": 28.68, "vol": 0.6},
+  {"golpe": "ID_GOLPE_CIERRE", "en": 48.16, "vol": 0.4}
+ ]
+}

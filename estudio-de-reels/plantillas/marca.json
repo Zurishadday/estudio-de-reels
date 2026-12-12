@@ -1,0 +1,17 @@
+{
+  "_nota": "Rellena con los datos de tu marca. Los scripts leen colores y fuente para subtítulos e imágenes; el resto (tono, público, reglas, cta) lo usa Claude al escribir guiones y captions. Colores en hex. Las fuentes: un nombre instalado o una ruta a un .ttf dentro de fuentes/.",
+  "nombre": "Mi Marca",
+  "usuario": "@mi_usuario",
+  "colores": {"primario": "#1F6FFF", "acento": "#FFD400", "fondo": "#111318", "texto": "#FFFFFF"},
+  "fuente_titulos": "",
+  "fuente_texto": "",
+  "logo": "",
+  "tono_de_voz": "Cercano, claro y directo; explica como a un amigo, sin tecnicismos innecesarios.",
+  "publico": "Personas que quieren aprender el tema desde cero.",
+  "reglas": ["Nunca prometer resultados garantizados", "No inventar datos ni cifras"],
+  "cta": "Sígueme para más",
+  "temas": {
+    "oscuro": {"fondo": "#111318", "fondo2": "#1E222B", "texto": "#FFFFFF", "suave": "#A9B0BD", "acento": "#FFD400", "acento2": "#FF4D6D"},
+    "claro":  {"fondo": "#F7F5F0", "fondo2": "#FFFFFF", "texto": "#14161A", "suave": "#5C6370", "acento": "#FF5A1F", "acento2": "#1F6FFF"}
+  }
+}

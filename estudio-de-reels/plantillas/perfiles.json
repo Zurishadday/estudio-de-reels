@@ -1,0 +1,838 @@
+{
+ "nota": "Perfil ideal de cada escena (criterio de music supervisor, propuesto por la IA). Se calibra con tus elecciones: si una canción que tú eliges saca menos de 70, se corrige el perfil, no la canción.",
+ "vecinos": {
+  "emocion": [
+   [
+    "calma",
+    "concentracion"
+   ],
+   [
+    "calma",
+    "introspeccion"
+   ],
+   [
+    "calma",
+    "bienestar"
+   ],
+   [
+    "calma",
+    "ternura"
+   ],
+   [
+    "concentracion",
+    "determinacion"
+   ],
+   [
+    "concentracion",
+    "curiosidad"
+   ],
+   [
+    "introspeccion",
+    "nostalgia"
+   ],
+   [
+    "introspeccion",
+    "esperanza"
+   ],
+   [
+    "nostalgia",
+    "tristeza"
+   ],
+   [
+    "nostalgia",
+    "ternura"
+   ],
+   [
+    "ternura",
+    "esperanza"
+   ],
+   [
+    "tristeza",
+    "frustracion"
+   ],
+   [
+    "frustracion",
+    "enojo"
+   ],
+   [
+    "bienestar",
+    "alegria"
+   ],
+   [
+    "bienestar",
+    "satisfaccion"
+   ],
+   [
+    "alegria",
+    "euforia"
+   ],
+   [
+    "alegria",
+    "comica"
+   ],
+   [
+    "satisfaccion",
+    "orgullo"
+   ],
+   [
+    "satisfaccion",
+    "alivio"
+   ],
+   [
+    "alivio",
+    "esperanza"
+   ],
+   [
+    "esperanza",
+    "epica"
+   ],
+   [
+    "curiosidad",
+    "complicidad"
+   ],
+   [
+    "curiosidad",
+    "misterio"
+   ],
+   [
+    "curiosidad",
+    "asombro"
+   ],
+   [
+    "complicidad",
+    "travesura"
+   ],
+   [
+    "complicidad",
+    "ironia"
+   ],
+   [
+    "misterio",
+    "tension"
+   ],
+   [
+    "misterio",
+    "miedo"
+   ],
+   [
+    "anticipacion",
+    "tension"
+   ],
+   [
+    "anticipacion",
+    "urgencia"
+   ],
+   [
+    "anticipacion",
+    "determinacion"
+   ],
+   [
+    "asombro",
+    "epica"
+   ],
+   [
+    "tension",
+    "urgencia"
+   ],
+   [
+    "tension",
+    "miedo"
+   ],
+   [
+    "urgencia",
+    "caos"
+   ],
+   [
+    "enojo",
+    "poder"
+   ],
+   [
+    "comica",
+    "travesura"
+   ],
+   [
+    "comica",
+    "verguenza"
+   ],
+   [
+    "comica",
+    "caos"
+   ],
+   [
+    "travesura",
+    "ironia"
+   ],
+   [
+    "ironia",
+    "verguenza"
+   ],
+   [
+    "euforia",
+    "poder"
+   ],
+   [
+    "euforia",
+    "orgullo"
+   ],
+   [
+    "poder",
+    "determinacion"
+   ],
+   [
+    "poder",
+    "orgullo"
+   ],
+   [
+    "determinacion",
+    "epica"
+   ]
+  ],
+  "caracter": [
+   [
+    "jugueton",
+    "ligero"
+   ],
+   [
+    "jugueton",
+    "torpe"
+   ],
+   [
+    "jugueton",
+    "magico"
+   ],
+   [
+    "intimo",
+    "calido"
+   ],
+   [
+    "intimo",
+    "tierno"
+   ],
+   [
+    "intimo",
+    "relajado"
+   ],
+   [
+    "relajado",
+    "calido"
+   ],
+   [
+    "relajado",
+    "ligero"
+   ],
+   [
+    "cool",
+    "festivo"
+   ],
+   [
+    "cool",
+    "futurista"
+   ],
+   [
+    "cool",
+    "agresivo"
+   ],
+   [
+    "solemne",
+    "epico"
+   ],
+   [
+    "misterioso",
+    "oscuro"
+   ],
+   [
+    "ligero",
+    "calido"
+   ],
+   [
+    "festivo",
+    "ligero"
+   ],
+   [
+    "seco",
+    "neutro"
+   ],
+   [
+    "calido",
+    "tierno"
+   ],
+   [
+    "urgente",
+    "agresivo"
+   ],
+   [
+    "urgente",
+    "epico"
+   ],
+   [
+    "urgente",
+    "caotico"
+   ],
+   [
+    "torpe",
+    "caotico"
+   ],
+   [
+    "neutro",
+    "relajado"
+   ],
+   [
+    "neutro",
+    "futurista"
+   ],
+   [
+    "magico",
+    "epico"
+   ],
+   [
+    "hipnotico",
+    "futurista"
+   ],
+   [
+    "hipnotico",
+    "misterioso"
+   ],
+   [
+    "hipnotico",
+    "relajado"
+   ],
+   [
+    "hipnotico",
+    "neutro"
+   ],
+   [
+    "solemne",
+    "intimo"
+   ]
+  ],
+  "arco": [
+   [
+    "plana",
+    "cae"
+   ],
+   [
+    "crece",
+    "con golpes"
+   ]
+  ]
+ },
+ "escenas": {
+  "1.1": {
+   "emocion": "calma",
+   "energia": 2,
+   "bpm": [
+    85,
+    110
+   ],
+   "caracter": "relajado",
+   "timbre": [
+    "guitarra",
+    "ukulele",
+    "piano",
+    "bateria"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "1.2": {
+   "emocion": "nostalgia",
+   "energia": 1,
+   "bpm": [
+    60,
+    85
+   ],
+   "caracter": "intimo",
+   "timbre": [
+    "piano",
+    "cuerdas",
+    "pads",
+    "guitarra"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "1.3": {
+   "emocion": "calma",
+   "energia": 2,
+   "bpm": [
+    70,
+    95
+   ],
+   "caracter": "relajado",
+   "timbre": [
+    "piano",
+    "bateria",
+    "bajo",
+    "pads",
+    "guitarra"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "2.1": {
+   "emocion": "complicidad",
+   "energia": 2,
+   "bpm": [
+    70,
+    115
+   ],
+   "caracter": "jugueton",
+   "timbre": [
+    "guitarra",
+    "bajo",
+    "pizzicato",
+    "mallets",
+    "piano"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "2.2": {
+   "emocion": "curiosidad",
+   "energia": 3,
+   "bpm": [
+    80,
+    110
+   ],
+   "caracter": "misterioso",
+   "timbre": [
+    "bajo",
+    "piano",
+    "pizzicato",
+    "synth",
+    "cuerdas"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "2.3": {
+   "emocion": "misterio",
+   "energia": 2,
+   "bpm": [
+    60,
+    90
+   ],
+   "caracter": "misterioso",
+   "timbre": [
+    "pads",
+    "piano",
+    "cuerdas",
+    "synth"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "2.4": {
+   "emocion": "tension",
+   "energia": 4,
+   "bpm": [
+    100,
+    140
+   ],
+   "caracter": "oscuro",
+   "timbre": [
+    "cuerdas",
+    "percusion",
+    "pads",
+    "synth"
+   ],
+   "arco": "crece",
+   "golpes": true
+  },
+  "2.5": {
+   "emocion": "anticipacion",
+   "energia": 3,
+   "bpm": [
+    95,
+    120
+   ],
+   "caracter": "cool",
+   "timbre": [
+    "bajo",
+    "bateria",
+    "cuerdas",
+    "synth",
+    "guitarra"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "2.6": {
+   "emocion": "urgencia",
+   "energia": 4,
+   "bpm": [
+    110,
+    140
+   ],
+   "caracter": "urgente",
+   "timbre": [
+    "cuerdas",
+    "percusion",
+    "synth",
+    "bateria"
+   ],
+   "arco": "crece",
+   "golpes": true
+  },
+  "3.1": {
+   "emocion": "comica",
+   "energia": 3,
+   "bpm": [
+    90,
+    120
+   ],
+   "caracter": "ligero",
+   "timbre": [
+    "acordeon",
+    "guitarra",
+    "ukulele",
+    "maderas",
+    "mallets"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "3.2": {
+   "emocion": "comica",
+   "energia": 3,
+   "bpm": [
+    100,
+    130
+   ],
+   "caracter": "torpe",
+   "timbre": [
+    "maderas",
+    "metales",
+    "mallets",
+    "pizzicato"
+   ],
+   "arco": "plana",
+   "golpes": true
+  },
+  "3.3": {
+   "emocion": "ironia",
+   "energia": 2,
+   "bpm": [
+    90,
+    115
+   ],
+   "caracter": "jugueton",
+   "timbre": [
+    "pizzicato",
+    "maderas",
+    "guitarra"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "3.4": {
+   "emocion": "verguenza",
+   "energia": 1,
+   "bpm": [
+    60,
+    90
+   ],
+   "caracter": "seco",
+   "timbre": [
+    "pizzicato",
+    "ukulele",
+    "maderas",
+    "piano"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "3.5": {
+   "emocion": "caos",
+   "energia": 5,
+   "bpm": [
+    130,
+    170
+   ],
+   "caracter": "caotico",
+   "timbre": [
+    "metales",
+    "maderas",
+    "percusion",
+    "mallets"
+   ],
+   "arco": "plana",
+   "golpes": true
+  },
+  "4.1": {
+   "emocion": "frustracion",
+   "energia": 1,
+   "bpm": [
+    60,
+    80
+   ],
+   "caracter": "intimo",
+   "timbre": [
+    "piano",
+    "cuerdas",
+    "pads"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "4.2": {
+   "emocion": "esperanza",
+   "energia": 2,
+   "bpm": [
+    70,
+    95
+   ],
+   "caracter": "calido",
+   "timbre": [
+    "piano",
+    "cuerdas",
+    "guitarra"
+   ],
+   "arco": "crece",
+   "golpes": false
+  },
+  "4.3": {
+   "emocion": "introspeccion",
+   "energia": 2,
+   "bpm": [
+    65,
+    90
+   ],
+   "caracter": "intimo",
+   "timbre": [
+    "piano",
+    "cuerdas",
+    "guitarra",
+    "pads"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "4.4": {
+   "emocion": "ternura",
+   "energia": 2,
+   "bpm": [
+    65,
+    90
+   ],
+   "caracter": "tierno",
+   "timbre": [
+    "piano",
+    "cuerdas",
+    "guitarra",
+    "mallets"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "5.1": {
+   "emocion": "enojo",
+   "energia": 4,
+   "bpm": [
+    85,
+    130
+   ],
+   "caracter": "agresivo",
+   "timbre": [
+    "guitarra electrica",
+    "bateria",
+    "bajo",
+    "synth"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "5.2": {
+   "emocion": "asombro",
+   "energia": 3,
+   "bpm": [
+    80,
+    120
+   ],
+   "caracter": "magico",
+   "timbre": [
+    "campanas",
+    "mallets",
+    "cuerdas",
+    "pads",
+    "piano"
+   ],
+   "arco": "crece",
+   "golpes": true
+  },
+  "6.1": {
+   "emocion": "euforia",
+   "energia": 5,
+   "bpm": [
+    115,
+    135
+   ],
+   "caracter": "festivo",
+   "timbre": [
+    "metales",
+    "bateria",
+    "bajo",
+    "guitarra",
+    "palmas"
+   ],
+   "arco": "plana",
+   "golpes": true
+  },
+  "6.2": {
+   "emocion": "poder",
+   "energia": 4,
+   "bpm": [
+    95,
+    115
+   ],
+   "caracter": "cool",
+   "timbre": [
+    "synth",
+    "bajo",
+    "bateria"
+   ],
+   "arco": "plana",
+   "golpes": true
+  },
+  "6.3": {
+   "emocion": "determinacion",
+   "energia": 4,
+   "bpm": [
+    65,
+    130
+   ],
+   "caracter": "urgente",
+   "timbre": [
+    "bateria",
+    "bajo",
+    "synth",
+    "guitarra electrica",
+    "cuerdas",
+    "percusion",
+    "metales"
+   ],
+   "arco": "plana",
+   "golpes": true
+  },
+  "6.4": {
+   "emocion": "orgullo",
+   "energia": 4,
+   "bpm": [
+    90,
+    125
+   ],
+   "caracter": "epico",
+   "timbre": [
+    "cuerdas",
+    "percusion",
+    "synth",
+    "piano"
+   ],
+   "arco": "crece",
+   "golpes": true
+  },
+  "6.5": {
+   "emocion": "epica",
+   "energia": 4,
+   "bpm": [
+    80,
+    120
+   ],
+   "caracter": "epico",
+   "timbre": [
+    "cuerdas",
+    "piano",
+    "percusion",
+    "metales"
+   ],
+   "arco": "crece",
+   "golpes": true
+  },
+  "7.1": {
+   "emocion": "calma",
+   "energia": 2,
+   "bpm": [
+    80,
+    105
+   ],
+   "caracter": "neutro",
+   "timbre": [
+    "piano",
+    "synth",
+    "bateria",
+    "guitarra",
+    "pads"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "7.2": {
+   "emocion": "curiosidad",
+   "energia": 3,
+   "bpm": [
+    90,
+    120
+   ],
+   "caracter": "futurista",
+   "timbre": [
+    "synth",
+    "pads",
+    "bateria"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "7.3": {
+   "emocion": "bienestar",
+   "energia": 3,
+   "bpm": [
+    95,
+    120
+   ],
+   "caracter": "ligero",
+   "timbre": [
+    "piano",
+    "guitarra",
+    "bateria",
+    "synth"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "7.4": {
+   "emocion": "alegria",
+   "energia": 3,
+   "bpm": [
+    90,
+    130
+   ],
+   "caracter": "festivo",
+   "timbre": [
+    "campanas",
+    "mallets",
+    "cuerdas",
+    "piano"
+   ],
+   "arco": "plana",
+   "golpes": false
+  },
+  "7.5": {
+   "emocion": "concentracion",
+   "energia": 2,
+   "bpm": [
+    60,
+    100
+   ],
+   "caracter": "hipnotico",
+   "timbre": [
+    "synth",
+    "pads",
+    "bateria",
+    "piano"
+   ],
+   "arco": "plana",
+   "golpes": false
+  }
+ },
+ "nota_emociones": "31 emociones en 7 familias (quietud, vulnerable, bienestar, intriga, tensión, humor, triunfo), propuestas por la IA. Sus descripciones para la IA están en scripts/oir_musica.py."
+}

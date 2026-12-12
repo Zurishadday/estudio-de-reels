@@ -1,0 +1,12 @@
+{
+  "video": "salida/03_cortado.mp4",
+  "palabras": "salida/03_cortado.palabras.json",
+  "salida": "salida/04_montaje.mp4",
+  "zoom": {"activo": true, "factor": 1.18, "empezar_con": "normal"},
+  "sonidos": {"activo": true, "volumen": 0.35},
+  "eventos": [
+    {"tipo": "imagen", "archivo": "assets/lista_1.png", "cuando": "frase exacta que dices", "modo": "completa"},
+    {"tipo": "imagen", "archivo": "assets/comparar_1.png", "cuando": "otra frase", "duracion": 3, "modo": "tarjeta"},
+    {"tipo": "broll", "archivo": "crudo/broll_manos.mp4", "cuando": "otra frase", "duracion": 2.5, "desde": 0}
+  ]
+}
