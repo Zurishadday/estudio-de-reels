@@ -1,7 +1,7 @@
 ---
 name: estudio-de-reels
 description: Estudio completo para producir reels verticales educativos (TikTok, Reels, Shorts) con la calidad de un editor profesional. Configura la marca del creador, le dice qué instalar y por qué, arma su biblioteca de música clasificada por emoción y escena, escribe guiones con ganchos y métodos de venta honestos, edita la toma (vertical, cortes, subtítulos fuera de la cara, B-roll), elige la música de cada momento con una tabla de puntos, pone golpes en las palabras clave, agrega la portada y prepara la publicación. Úsala cuando alguien quiera hacer reels o videos cortos, ponerle música o subtítulos a un video, o montar su estudio de contenido.
-license: Todos los derechos reservados (licencia por decidir)
+license: MIT (ver LICENSE)
 compatibility: Python 3.10+, ffmpeg. Opcional para que la IA escuche música: torch y transformers 4.x (unos 1.5 GB de modelo). Funciona con cualquier agente que pueda leer archivos y correr comandos en la terminal.
 metadata:
   version: "1.0"
