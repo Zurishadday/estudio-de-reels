@@ -1,16 +1,18 @@
 ---
 name: estudio-de-reels
-description: Estudio completo para producir reels verticales educativos (TikTok, Reels, Shorts) con la calidad de un editor profesional. Configura la marca del creador, le dice qué instalar y por qué, arma su biblioteca de música clasificada por emoción y escena, escribe guiones con ganchos y métodos de venta honestos, edita la toma (vertical, cortes, subtítulos fuera de la cara, B-roll), elige la música de cada momento con una tabla de puntos, pone golpes en las palabras clave, agrega la portada y prepara la publicación. Úsala cuando alguien quiera hacer reels o videos cortos, ponerle música o subtítulos a un video, o montar su estudio de contenido.
+description: Estudio completo para producir videos cortos de cualquier tipo (contenido educativo, anuncios y ventas, entretenimiento, marca personal, vlogs, producto, testimonios…) para TikTok, Reels y Shorts, con la calidad de un editor profesional. Configura la marca del creador, le dice qué instalar y por qué, arma su biblioteca de música clasificada por emoción y escena, escribe guiones con ganchos y la estructura que pide cada tipo de video, edita la toma (vertical, cortes, subtítulos fuera de la cara, B-roll), elige la música de cada momento con una tabla de puntos, pone golpes en las palabras clave, agrega la portada y prepara la publicación. Úsala cuando alguien quiera hacer reels o videos cortos de lo que sea, ponerle música o subtítulos a un video, o montar su estudio de contenido.
 license: MIT (ver LICENSE)
 compatibility: Python 3.10+, ffmpeg. Opcional para que la IA escuche música: torch y transformers 4.x (unos 1.5 GB de modelo). Funciona con cualquier agente que pueda leer archivos y correr comandos en la terminal.
 metadata:
   version: "1.0"
-  origen: método probado en reels reales de un canal educativo (dic-2026)
+  origen: método probado en reels reales (dic-2026)
 ---
 
 # Estudio de reels
 
-Convierte a un agente en el productor y editor de un creador que hace videos cortos educativos. Todo lo que hay aquí salió de reels reales que el creador aprobó o corrigió: no es teoría.
+Convierte a un agente en el productor y editor de quien hace videos cortos, **del tipo que sea**: enseñar algo, vender un producto, un anuncio, humor, la historia de su marca, un vlog, el detrás de cámaras de su negocio. Todo lo que hay aquí salió de reels reales que su creador aprobó o corrigió: no es teoría.
+
+Lo primero en cada video es saber **qué tipo de video es y para qué**: eso decide el guion, el ritmo, la música y el CTA (`referencias/guion.md` §2). Si no sale nadie a cámara (producto, pantalla, voz en off), lo de «la cara» no aplica y el B-roll o las imágenes cargan el video.
 
 `$SKILL` es la carpeta donde está este archivo. El **estudio** es la carpeta del creador donde viven su marca, su música y sus reels: corre los scripts **desde ahí** (o define la variable `REELS_ESTUDIO`).
 
@@ -42,7 +44,7 @@ Si en la carpeta no hay `marca.json`, el estudio no existe todavía. Guíalo pas
 
 ## Reglas de oro
 - Los primeros 2 segundos deciden todo: se empieza con el gancho, sin saludo.
-- Una idea por reel, de 20 a 45 s (más largo solo si la historia lo sostiene).
+- Una idea por video, de 15 a 45 s en la mayoría de los casos (más largo solo si la historia lo sostiene).
 - Subtítulos siempre, de 3 a 4 palabras por bloque, dentro de la zona segura y **nunca sobre la cara**.
 - Nunca más de ~5 s solo con la cara: va B-roll, una imagen o un texto grande.
 - El audio importa más que el video: voz limpia a −14 LUFS.

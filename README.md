@@ -1,13 +1,13 @@
 # Estudio de reels
 
-Una *skill* que convierte a tu asistente de IA en el productor y editor de tus videos cortos educativos (TikTok, Instagram Reels, YouTube Shorts): de la grabación al video listo para publicar, con subtítulos, B-roll, música elegida por emoción, golpes de sonido en las palabras clave y portada.
+Una *skill* que convierte a tu asistente de IA en el productor y editor de tus videos cortos, del tipo que sean (enseñar, vender, anuncios, humor, marca personal, vlogs, producto…), para TikTok, Instagram Reels y YouTube Shorts: de la grabación al video listo para publicar, con subtítulos, B-roll, música elegida por emoción, golpes de sonido en las palabras clave y portada.
 
 Está escrita en el formato abierto **Agent Skills** (un `SKILL.md` con sus referencias y scripts), así que no depende de un solo asistente.
 
 ## Qué hace
 - **Monta tu estudio:** revisa qué tienes instalado, te explica qué falta y para qué sirve, y define contigo tu marca (colores, fuentes, logo, tono, reglas).
 - **Arma tu biblioteca de música** clasificada en 30 escenas de cine y 31 emociones. Una IA (CLAP) escucha cada canción, y tú confirmas lo dudoso.
-- **Escribe guiones** con ganchos que funcionan y métodos de venta en su versión honesta.
+- **Escribe guiones** con ganchos que funcionan y la estructura de cada tipo de video (educativo, venta, anuncio, historia, humor, testimonio…).
 - **Edita:** vertical, audio limpio, cortes de silencios, transcripción con Whisper, subtítulos que nunca tapan tu cara, B-roll e imágenes de apoyo.
 - **Pone la música por escenas** con una tabla de puntos que te muestra por qué eligió cada canción, golpes justo en la palabra y portada sin cara al final.
 - **Prepara la publicación:** caption fiel a lo que dijiste, hora local correcta y revisión de métricas a las 48 h.

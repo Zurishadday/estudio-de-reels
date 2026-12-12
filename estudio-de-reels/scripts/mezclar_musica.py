@@ -16,7 +16,7 @@ musica_plan.json (las rutas son relativas a la carpeta del reel):
   "golpes": [{"golpe": "352465", "en": 2.08, "vol": 0.8}]   # "en" = segundo de la palabra; el pico del golpe cae ahí
 }
 - "cancion" / "golpe": un pedazo del nombre del archivo en musica/catalogo.json (el id de Pixabay basta).
-- "db": dB extra sobre la ganancia del catálogo (-8 en explicaciones densas). "entra"/"sale": fundidos (1 s / 1.5 s).
+- "db": dB extra sobre la ganancia del catálogo (-8 cuando lo importante es lo que se dice). "entra"/"sale": fundidos (1 s / 1.5 s).
 - "sube_en": a partir de ese segundo la canción sube +4 dB en 1.4 s (para el cierre, «empieza por aquí»).
 --registrar anota el reel en `usado_en` de cada canción y golpe del catálogo.
 """

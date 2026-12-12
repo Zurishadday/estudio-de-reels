@@ -9,7 +9,7 @@ A cada momento de un reel le va la música de su escena. Las escenas se agrupan 
 |---|---|---|---|
 | 1.1 Anécdota casual | «Oye, me pasó esto», plática relajada | calma | acoustic vlog, laid back |
 | 1.2 Flashback | «Hace muchos años…», recuerdo | nostalgia | nostalgic piano |
-| 1.3 Explicación tranquila | Enseñas algo con calma | calma | lofi study |
+| 1.3 Explicación tranquila | Explicas o muestras algo con calma | calma | lofi study |
 
 ### 2. Intriga: algo se está cocinando
 | Escena | Cómo se siente | Emoción | Buscar en Pixabay |
@@ -36,7 +36,7 @@ A cada momento de un reel le va la música de su escena. Las escenas se agrupan 
 | 4.1 Tocar fondo | «Sentía que no era para mí» | frustración | sad piano struggle |
 | 4.2 La mano que te ayuda | «Un amigo me dijo…», se abre una puerta | esperanza | hopeful |
 | 4.3 La lección | «Lo que aprendí es…», paz contigo mismo y propósito | introspección | acoustic guitar reflective |
-| 4.4 Ternura | Familia, alumnos, un gesto bonito | ternura | tender piano |
+| 4.4 Ternura | Familia, clientes, amigos, un gesto bonito | ternura | tender piano |
 
 ### 5. Opinión: cuando tomas postura
 | Escena | Cómo se siente | Emoción | Buscar en Pixabay |
@@ -53,10 +53,10 @@ A cada momento de un reel le va la música de su escena. Las escenas se agrupan 
 | 6.4 Antes y después | La transformación, el «mira ahora» | orgullo | transformation orchestral |
 | 6.5 Tú también puedes | Inspiración épica, el empujón final | épica | inspiring epic |
 
-### 7. Fondo neutro: para enseñar sin emoción fuerte
+### 7. Fondo neutro: cuando lo importante es lo que se dice o se muestra
 | Escena | Cómo se siente | Emoción | Buscar en Pixabay |
 |---|---|---|---|
-| 7.1 Tutorial paso a paso | Pantalla, código, sin distraer | calma | tutorial background, lofi |
+| 7.1 Tutorial paso a paso | Pasos, pantalla, producto, sin distraer | calma | tutorial background, lofi |
 | 7.2 Tecnología y futuro | IA, innovación | curiosidad | technology |
 | 7.3 Datos y negocios | Optimista, profesional | bienestar | corporate |
 | 7.4 Temporada | Navidad, fin de año, regreso a clases | alegría | christmas (según la fecha) |

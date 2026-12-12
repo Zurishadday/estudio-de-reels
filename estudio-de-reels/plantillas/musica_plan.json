@@ -5,7 +5,7 @@
  "salida": "salida/final_musica.mp4",
  "portada": "assets/portada_1.png",
  "bloques": [
-  {"cancion": "ID_CANCION_EXPLICACION", "desde": 0.6, "hasta": 29.0, "db": -8},
+  {"cancion": "ID_CANCION_DESARROLLO", "desde": 0.6, "hasta": 29.0, "db": -8},
   {"cancion": "ID_CANCION_CIERRE", "desde": 28.4, "hasta": "fin", "db": -4, "sube_en": 40.4}
  ],
  "golpes": [
