@@ -21,8 +21,8 @@ Está escrita en el formato abierto **Agent Skills** (un `SKILL.md` con sus refe
 
 ## Requisitos
 - Python 3.10 o más nuevo y ffmpeg.
-- `pip install -r requirements.txt` (obligatorio).
-- `pip install -r requirements-musica-ia.txt` (opcional, para que la IA escuche la música; el modelo pesa ≈ 1.5 GB).
+- `pip install -r estudio-de-reels/requirements.txt` (obligatorio).
+- `pip install -r estudio-de-reels/requirements-musica-ia.txt` (opcional, para que la IA escuche la música; el modelo pesa ≈ 1.5 GB).
 
 ## Licencias del contenido
 Los scripts no traen música ni videos. La música y el B-roll los descargas tú de Pixabay y Pexels, que permiten usarlos en tus videos, pero **no redistribuir los archivos tal cual**. Por eso no van en este repositorio.
