@@ -29,8 +29,7 @@ Si en la carpeta no hay `marca.json`, el estudio no existe todavía. Guíalo pas
 1. **Revisar la instalación:** corre `python $SKILL/scripts/comprobar.py`. La tabla dice qué falta, para qué sirve y cómo instalarlo. Explícale lo obligatorio (ffmpeg, Whisper) y lo opcional (la IA que escucha música). Lo instala él, o tú si te da permiso. Detalle en `referencias/instalacion.md`.
 2. **Crear el estudio:** corre `python $SKILL/scripts/preparar_estudio.py`.
 3. **Definir la marca:** colores, fuentes, logo, tono, público, reglas de lo que nunca se dice y llamado a la acción. Pregúntale y llena `marca.json`. Ver `referencias/marca.md`.
-4. **Armar la biblioteca de música:** una o dos canciones por escena, más diez golpes. Ver `referencias/musica.md`. Sin biblioteca, el reel sale sin música; dile que es el paso que más se nota en el resultado.
-5. **Efectos y B-roll:** los efectos básicos se generan solos. El B-roll se busca **por reel**, nunca se reusa. Ver `referencias/broll.md`.
+4. **Armar el repertorio:** música por escena, golpes, efectos de sonido y B-roll propio. Corre `python $SKILL/scripts/repertorio.py` para ver qué falta y **díselo al usuario con una lista**: qué es, para qué sirve, de dónde sale, cuánto pesa y qué licencia tiene. Espera su sí antes de descargar, y empieza por el kit básico. Es el paso que más se nota en el resultado. Ver `referencias/repertorio.md`.
 
 ## Cada reel
 | Paso | Qué haces | Guía |
@@ -52,4 +51,4 @@ Si en la carpeta no hay `marca.json`, el estudio no existe todavía. Guíalo pas
 - Respeta las reglas de la marca (`marca.json` → `reglas`): sin promesas que no puedan cumplir y sin cifras sin fuente.
 
 ## Referencias
-`instalacion` · `marca` · `guion` · `grabacion` · `edicion` · `broll` · `musica` · `mezcla` · `publicar` · `errores` (en `referencias/`). Plantillas en `plantillas/`. Escenas y emociones en `plantillas/escenas.md` y `plantillas/perfiles.json`.
+`instalacion` · `marca` · `repertorio` · `guion` · `grabacion` · `edicion` · `broll` · `musica` · `mezcla` · `publicar` · `errores` (en `referencias/`). Plantillas en `plantillas/`. Escenas y emociones en `plantillas/escenas.md` y `plantillas/perfiles.json`.

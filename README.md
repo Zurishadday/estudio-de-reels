@@ -6,6 +6,7 @@ Está escrita en el formato abierto **Agent Skills** (un `SKILL.md` con sus refe
 
 ## Qué hace
 - **Monta tu estudio:** revisa qué tienes instalado, te explica qué falta y para qué sirve, y define contigo tu marca (colores, fuentes, logo, tono, reglas).
+- **Te dice qué repertorio conseguir** (música por escena, golpes, efectos y B-roll propio), para qué sirve cada cosa y cuánto pesa, y lleva la cuenta de lo que falta.
 - **Arma tu biblioteca de música** clasificada en 30 escenas de cine y 31 emociones. Una IA (CLAP) escucha cada canción, y tú confirmas lo dudoso.
 - **Escribe guiones** con ganchos que funcionan y la estructura de cada tipo de video (educativo, venta, anuncio, historia, humor, testimonio…).
 - **Edita:** vertical, audio limpio, cortes de silencios, transcripción con Whisper, subtítulos que nunca tapan tu cara, B-roll e imágenes de apoyo.

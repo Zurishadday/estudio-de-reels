@@ -45,7 +45,7 @@ def main():
         creado.append(rel)
 
     archivo("marca.json", copiar_de=estudio.plantilla("marca.json"))
-    for c in ("fuentes", "sonidos", "proyectos"):
+    for c in ("fuentes", "sonidos", "proyectos", "broll"):
         carpeta(c)
     carpeta("musica", "entrada")
     for ruta in ESCENAS.values():  # camas/<familia>/<escena> y golpes/B-x_nombre
@@ -60,8 +60,8 @@ def main():
     print("\nQué falta llenar:")
     print("  1. marca.json: nombre, usuario, colores, fuentes, tono de voz, público, reglas y cta (trae valores de ejemplo).")
     print("  2. fuentes/: pon un .ttf grueso (ej. de Google Fonts) para subtítulos e imágenes; si no, se usa Arial.")
-    print("  3. musica/entrada/: tus canciones (mp3) con licencia de uso; luego clasificar_musica.py las acomoda.")
-    print("  4. sonidos/: opcional; whoosh.wav y pop.wav se generan solos la primera vez que corres montaje.py.")
+    print("  3. El repertorio: música por escena, golpes, efectos (sonidos/) y B-roll propio (broll/).")
+    print("     Para ver qué falta:  python <skill>/scripts/repertorio.py  (qué buscar: referencias/repertorio.md)")
     print("  Para revisar que tengas todo instalado:  python <skill>/scripts/comprobar.py")
 
 
