@@ -25,6 +25,13 @@ Está escrita en el formato abierto **Agent Skills** (un `SKILL.md` con sus refe
 - `pip install -r estudio-de-reels/requirements.txt` (obligatorio).
 - `pip install -r estudio-de-reels/requirements-musica-ia.txt` (opcional, para que la IA escuche la música; el modelo pesa ≈ 1.5 GB).
 
+## Dónde se descarga todo (gratis)
+- **Música, golpes y efectos:** [Pixabay Music](https://pixabay.com/music/) y [Pixabay Sound Effects](https://pixabay.com/sound-effects/).
+- **B-roll:** [Pexels](https://www.pexels.com/videos/) y [Pixabay Videos](https://pixabay.com/videos/).
+- **Fuentes:** [Google Fonts](https://fonts.google.com).
+
+No necesitas pagar suscripciones de música ni de video: la skill te dice qué buscar en cada sitio para cada momento.
+
 ## Licencias del contenido
 Los scripts no traen música ni videos. La música y el B-roll los descargas tú de Pixabay y Pexels, que permiten usarlos en tus videos, pero **no redistribuir los archivos tal cual**. Por eso no van en este repositorio.
 

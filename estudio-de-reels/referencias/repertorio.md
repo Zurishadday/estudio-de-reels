@@ -2,11 +2,26 @@
 
 El repertorio es todo lo que el estudio necesita tener **antes** de editar: música por escena, golpes, efectos de sonido y B-roll propio. Sin él, los videos salen planos. Con él, cada video se arma en minutos.
 
+## Dónde se descarga todo, gratis
+Todo el repertorio sale de sitios gratuitos que permiten usarlo en videos, también con fines comerciales y sin tener que dar crédito. Recomiéndaselos al usuario para que no tenga que pagar por música, efectos ni videos:
+
+| Qué | Dónde | Notas |
+|---|---|---|
+| **Música** | Pixabay Music: https://pixabay.com/music/ | Prefiere canciones sin Content ID y no hechas con IA (`musica.md` §1) |
+| **Golpes y efectos de sonido** | Pixabay Sound Effects: https://pixabay.com/sound-effects/ | Busca en inglés; los términos están en las tablas de abajo |
+| **B-roll de stock** | Pexels: https://www.pexels.com/videos/ | Filtra por orientación vertical; también tiene fotos |
+| **Más B-roll** | Pixabay Videos: https://pixabay.com/videos/ | Si en Pexels no está lo que buscas |
+| **Fuentes** | Google Fonts: https://fonts.google.com | Gratis para todo uso; descarga el `.ttf` a `fuentes/` |
+
+Lo que no está permitido en estos sitios: revender o redistribuir los archivos tal cual (por ejemplo, subir la canción sola). Usarlos dentro de tus videos sí se puede. Las licencias pueden cambiar: si hay duda, que el usuario lea la de cada sitio.
+
+Ni siquiera las herramientas cuestan: ffmpeg, Python, Whisper y el modelo que escucha la música (CLAP) son gratuitos y corren en su computadora (`instalacion.md`).
+
 ## 1. Cómo se lo comunicas al usuario
 Al montar el estudio, y cada vez que `repertorio.py` diga que falta algo, **díselo con una lista clara antes de descargar nada**:
 
 > Para que tus videos tengan música y efectos como los de un editor, hay que armar tu repertorio. Esto es lo que vamos a conseguir:
-> - **Música:** 8 canciones para empezar (el kit básico), de Pixabay. Gratis, se pueden usar en tus videos. Unos 40 MB.
+> - **Música:** 8 canciones para empezar (el kit básico), de Pixabay. Gratis, se pueden usar en tus videos, sin pagar ni dar crédito. Unos 40 MB.
 > - **Golpes:** 10 sonidos cortos que marcan los momentos clave (el gancho, el giro, el cierre). Unos 2 MB.
 > - **Efectos:** 12 sonidos (clic, teclado, error, logro…). Unos 2 MB.
 > - **B-roll tuyo:** 10 tomas que grabas tú con el celular (te digo cuáles).
